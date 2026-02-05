@@ -41,6 +41,7 @@
 - [Abdullahil Baki](https://github.com/abdullahilbaki)
 - [Yash Patel](https://github.com/WildTrio)
 - [Sanzid Ahmed](https://github.com/Sanzid-Ahmed)
+- [Karuna Gawai](https://github.com/zero-one1)
 - [Avinash Mishra] (https://github.com/avinashmishra-02)
 - [Nischal Chaudhary] (https://github.com/ronnin796)
 - Srinivas Nayani
